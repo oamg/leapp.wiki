@@ -111,4 +111,4 @@ $ leapp-tool destroy-container leapp-migrated-container
 
 ## Known issues
 
-For a list of known issues and debugging tips, check the [Known issues](https://github.com/leapp-to/leapp/wiki/https://github.com/leapp-to/leapp/wiki/Running-LeApp's-stateless-containers-on-OpenShift#known-issues) and [Debugging](https://github.com/leapp-to/leapp/wiki/Running-LeApp's-stateless-containers-on-OpenShift#debugging) section from our stateless document.
+For a list of known issues and debugging tips, check the [Known issues](https://github.com/leapp-to/leapp/wiki/Running-LeApp's-stateless-containers-on-OpenShift#known-issues) and [Debugging](https://github.com/leapp-to/leapp/wiki/Running-LeApp's-stateless-containers-on-OpenShift#debugging) section from our stateless document.
