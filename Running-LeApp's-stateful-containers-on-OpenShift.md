@@ -16,12 +16,13 @@ Please, check out our [stateless](https://github.com/leapp-to/leapp/wiki/Running
 
 ## LeApp to OpenShift migration
 
-The overall procedure to get a LeApp stateful container running on OpenShift is as follows. LeApp should be used to migrate a given source machine to a container in a given target machine. Then a helper script should be executed in order to generate OpenShift template files. After some tweaks in OpenShift, the stateful container can be finally created. Below steps describe this procedure in more details.
+The overall procedure to get a LeApp stateful container running on OpenShift is as follows. LeApp should be used to migrate a given source machine to a container in a given target machine. Then a helper script should be executed in order to generate the OpenShift template files. After some tweaks in OpenShift, the stateful container can be finally created. Below steps describe this procedure in more details.
 
 ### Requirements and assumptions
 
 * OpenShift up and running on target machine
 * Privileges to create and mount emptyDir and hostPath volumes in target machine
+* Single-node OpenShift cluster
 
 ### Migration process
 
